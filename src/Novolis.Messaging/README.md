@@ -14,7 +14,7 @@ Pulse-based in-process messaging (PulseFlow): pulses are written to a `Channel<I
 dotnet add package Novolis.Messaging
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 Depends on `Novolis.Messaging.Channels`.
 

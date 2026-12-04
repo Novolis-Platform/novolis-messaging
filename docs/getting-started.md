@@ -4,7 +4,7 @@ Novolis messaging ships two packages: **Novolis.Messaging.Channels** for DI-frie
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download)
 
 ## Build
 

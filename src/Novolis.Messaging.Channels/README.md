@@ -14,7 +14,7 @@ Registers `System.Threading.Channels.Channel<T>` (plus reader/writer) in depende
 dotnet add package Novolis.Messaging.Channels
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 
