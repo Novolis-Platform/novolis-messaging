@@ -1,7 +1,7 @@
 using System.Threading.Channels;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using Novolis.Testing.TestBases;
+using Novolis.Messaging.Unit.Hosting;
 using TUnit.Core;
 
 namespace Novolis.Messaging.Channels.Tests;

@@ -2,8 +2,7 @@ using System.Diagnostics;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using Novolis.Testing.TUnit;
-using Novolis.Testing.TestBases;
+using Novolis.Messaging.Unit.Hosting;
 using TUnit.Core;
 
 namespace Novolis.Messaging.Tests;
@@ -25,12 +24,8 @@ public class PulseFlowTests : HostApplicationTestBase
         builder.Services.AddHostedService<MyService>();
         builder.Services.AddSingleton(_container);
 
-        TestContext.Current?.WriteTable(builder.Services.Select(x => new
-        {
-            Service = x.ServiceType.Name,
-            Implementation = x.ImplementationType?.Name,
-            x.Lifetime
-        }).OrderBy(x => x.Service));
+        foreach (var service in builder.Services.OrderBy(x => x.ServiceType.Name))
+            TestContext.Current?.OutputWriter.WriteLine($"{service.ServiceType.Name} {service.ImplementationType?.Name} {service.Lifetime}");
         return Task.CompletedTask;
     }
 
@@ -51,7 +46,8 @@ public class PulseFlowTests : HostApplicationTestBase
             new { Name = "Timer2", Count = _container.TimerPulses2.Count },
         };
 
-        TestContext.Current?.WriteTable(overview);
+        foreach (var row in overview)
+            TestContext.Current?.OutputWriter.WriteLine($"{row.Name}={row.Count}");
 
         await Assert.That(_container.BlueMessages).IsNotEmpty();
         await Assert.That(_container.RedMessages).IsNotEmpty();

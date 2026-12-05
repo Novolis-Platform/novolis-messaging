@@ -1,7 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using Novolis.Testing.TestBases;
+using Novolis.Messaging.Unit.Hosting;
 using TUnit.Core;
 
 namespace Novolis.Messaging.Tests;
