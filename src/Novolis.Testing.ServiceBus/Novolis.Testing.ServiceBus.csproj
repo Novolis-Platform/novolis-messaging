@@ -1,4 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <!-- This repository publishes the package id that moved from novolis-testing. -->
   <PropertyGroup>
     <PackageId>Novolis.Testing.ServiceBus</PackageId>
     <Description>TUnit Service Bus test host over AlmostServiceBus (Novolis Client + Broker.Almost).</Description>
