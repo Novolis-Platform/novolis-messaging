@@ -68,6 +68,16 @@
         "Novolis.Messaging.slnx"
       ]
     },
+    "Novolis.Testing.ServiceBus": {
+      "project": "src/Novolis.Testing.ServiceBus/Novolis.Testing.ServiceBus.csproj",
+      "paths": [
+        "src/Novolis.Testing.ServiceBus/**",
+        "src/Novolis.Messaging.ServiceBus.*/**",
+        "tests/Novolis.Messaging.Unit/ServiceBusTestHostTests.cs",
+        "Directory.Packages.props",
+        "Novolis.Messaging.slnx"
+      ]
+    },
     "Novolis.Messaging.SecureText": {
       "project": "src/Novolis.Messaging.SecureText/Novolis.Messaging.SecureText.csproj",
       "paths": [

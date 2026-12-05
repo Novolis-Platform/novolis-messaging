@@ -25,5 +25,6 @@
     <ProjectReference Include="../../src/Novolis.Messaging.ServiceBus.Client/Novolis.Messaging.ServiceBus.Client.csproj" />
     <ProjectReference Include="../../src/Novolis.Messaging.ServiceBus.Broker.Almost/Novolis.Messaging.ServiceBus.Broker.Almost.csproj" />
     <ProjectReference Include="../../src/Novolis.Messaging.SecureText/Novolis.Messaging.SecureText.csproj" />
+    <ProjectReference Include="../../src/Novolis.Testing.ServiceBus/Novolis.Testing.ServiceBus.csproj" />
   </ItemGroup>
 </Project>
