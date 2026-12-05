@@ -17,6 +17,8 @@
     <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
     <PackageVersion Include="AlmostServiceBus" Version="0.7.2" />
     <PackageVersion Include="AlmostServiceBus.TestHost" Version="0.7.2" />
+    <PackageVersion Include="Bitvantage.Ethernet.OuiDatabase" Version="1.0.0" />
+    <PackageVersion Include="SharpPcap" Version="6.3.1" />
     <PackageVersion Include="StackExchange.Redis" Version="3.4.5" />
     <PackageVersion Include="Testcontainers.Redis" Version="4.16.0" />
     <PackageVersion Include="ConsoleTableExt" Version="3.3.0" />

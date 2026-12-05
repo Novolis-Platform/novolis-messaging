@@ -78,6 +78,14 @@
         "Novolis.Messaging.slnx"
       ]
     },
+    "Novolis.Transports.WireFish": {
+      "project": "src/Novolis.Transports.WireFish/Novolis.Transports.WireFish.csproj",
+      "paths": [
+        "src/Novolis.Transports.WireFish/**",
+        "tests/Novolis.Messaging.Unit/WireFish/**",
+        "Novolis.Messaging.slnx"
+      ]
+    },
     "Novolis.Messaging.SecureText": {
       "project": "src/Novolis.Messaging.SecureText/Novolis.Messaging.SecureText.csproj",
       "paths": [

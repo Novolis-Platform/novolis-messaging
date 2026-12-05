@@ -52,6 +52,7 @@
 | `Novolis.Messaging.ServiceBus.Client` | `dotnet add package Novolis.Messaging.ServiceBus.Client` | [README](https://github.com/Novolis-Platform/novolis-messaging/blob/main/src/Novolis.Messaging.ServiceBus.Client/README.md) |
 | `Novolis.Messaging.ServiceBus.Broker.Almost` | `dotnet add package Novolis.Messaging.ServiceBus.Broker.Almost` | [README](https://github.com/Novolis-Platform/novolis-messaging/blob/main/src/Novolis.Messaging.ServiceBus.Broker.Almost/README.md) |
 | `Novolis.Testing.ServiceBus` | `dotnet add package Novolis.Testing.ServiceBus` | [README](src/Novolis.Testing.ServiceBus/README.md) |
+| `Novolis.Transports.WireFish` | `dotnet add package Novolis.Transports.WireFish` | [README](src/Novolis.Transports.WireFish/README.md) |
 | `Novolis.Messaging.SecureText` | `dotnet add package Novolis.Messaging.SecureText` | [README](https://github.com/Novolis-Platform/novolis-messaging/blob/main/src/Novolis.Messaging.SecureText/README.md) |
 
 For NuGet.org and Visual Studio, the **embedded** README.md inside each package is authoritative.
@@ -76,6 +77,7 @@ In-process messaging for .NET: **channels** (`System.Threading.Channels` + DI), 
 | `Novolis.Messaging.ServiceBus.Client` | Azure SDK adapter (cloud + Almost) |
 | `Novolis.Messaging.ServiceBus.Broker.Almost` | AlmostServiceBus in-process broker |
 | `Novolis.Messaging.SecureText` | Authenticated encrypted text envelopes and replay policy |
+| `Novolis.Transports.WireFish` | Live packet capture (SharpPcap) routed through `Novolis.Messaging.Channels` |
 
 ## Quick start
 
