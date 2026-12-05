@@ -1,3 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <PackageId>Novolis.Messaging</PackageId>
@@ -8,7 +9,5 @@
     <InternalsVisibleTo Include="Novolis.Messaging.Unit" />
     <InternalsVisibleTo Include="Novolis.Messaging.Tests" />
     <ProjectReference Include="..\Novolis.Messaging.Channels\Novolis.Messaging.Channels.csproj" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
-    <PackageReference Include="Microsoft.Extensions.Options" />
   </ItemGroup>
 </Project>
